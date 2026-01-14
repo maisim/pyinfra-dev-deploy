@@ -1,0 +1,10 @@
+[project]
+name = "pyinfra-dev-deploy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "git-aggregator>=4.1",
+    "pyinfra>=3.0b0",
+]

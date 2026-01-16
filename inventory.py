@@ -2,21 +2,24 @@
 # Hosts in this list will be part of the pyinfra_dev group.
 pyinfra_dev = [
     ("@local", {
-        # The pyinfra repository to clone/aggregate
-        "pyinfra_repo_url": "https://github.com/pyinfra-dev/pyinfra.git",
+        # GitHub repository (format: owner/repo)
+        "repo": "pyinfra-dev/pyinfra",
         
-        # Parent directory for the development workspace (relative to home)
-        "workspace_dir_name": "workspace",
+        # List of PR numbers to aggregate (base branch auto-detected from GitHub)
+        "prs": [1500],
         
-        # Name of the folder for the pyinfra project itself
-        "project_dir_name": "pyinfra",
+        # Optional: Your personal fork for pushing changes (format: owner/repo)
+        # "my_fork": "maisim/pyinfra",
         
-        # List of PR numbers or branch names to aggregate into 'dev-custom'
-        "pyinfra_prs": [
-            "pr1-add-gpg-operations",
-            "pr2-add-deb822-support",
-            "pr3-manage-apt-key-removal",
-        ],
+        # Optional: Destination directory for the git repository
+        # Defaults to ~/workspace/{repo_name}-pr{pr1}-pr{pr2}
+        # "dest_dir": "~/workspace/pyinfra-custom",
+        
+        # Optional: GitHub personal access token to avoid API rate limits
+        # "github_token": "ghp_xxxxxxxxxxxx",
+        
+        # Optional: Override auto-detected base branch
+        # "base_branch": "3.x",
     })
 ]
 
